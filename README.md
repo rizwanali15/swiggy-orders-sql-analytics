@@ -48,26 +48,6 @@ An end-to-end **Data Warehousing and Business Intelligence** project built using
                       +-------------------+
 ```
 
-## Repository Structure
-
-swiggy-orders-sql-analytics/
-│
-├── README.md
-├── .gitignore
-│
-├── sql/
-│   ├── 01_data_cleaning.sql
-│   ├── 02_star_schema_ddl.sql
-│   ├── 03_etl_load.sql
-│   └── 04_business_analysis.sql
-│
-├── data/
-│   └── Swiggy_Data.csv
-│
-└── dashboard/
-    └── Swiggy_Sales_Report.pbix     # Power BI report file
-
-
 ## Key Business Metrics & Queries
 
 * ... Core KPIs: Total orders, total revenue (INR Million), average dish price (INR), and average customer rating.
